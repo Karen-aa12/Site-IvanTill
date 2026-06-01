@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("https://media.tenor.com/PpRHtpDeps0AAAAe/ivan-ivan-alien-stage.png");
+    background-size: cover;          
+    background-position: center;     
+    background-repeat: no-repeat;    
+    background-attachment: fixed;    
+}
+
+.navbar {
+    width: 2920px;
+    height: 100px;
+    background-color: rgb(0, 0, 0);
+}
+
+.ivanVivo {
+    color: white;
+}
